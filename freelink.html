@@ -237,62 +237,125 @@
             display: block;
         }
 
-        /* CAROUSEL PROJECTS */
+        /* INTERACTIVE CAROUSELS + STORY SLIDERS */
 
-        .carousel-project {
-            margin-bottom: 55px;
-        }
-
-        .carousel-title {
-            font-size: 12px;
-            font-weight: 600;
-            margin-bottom: 15px;
-        }
-
-        .carousel-slides {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 14px;
-        }
-
-        .carousel-slides img {
-            width: 100%;
-            aspect-ratio: 4 / 5;
-            object-fit: cover;
-            display: block;
-        }
-
-        .carousel-caption {
-            color: var(--fl-muted);
-            font-size: 11px;
-            margin-top: 12px;
-        }
-
-        /* STORY SEQUENCES */
-
+        .carousel-project,
         .story-project {
             margin-bottom: 55px;
         }
 
+        .carousel-title,
         .story-title {
             font-size: 12px;
             font-weight: 600;
             margin-bottom: 15px;
         }
 
-        .story-slides {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 14px;
+        .carousel,
+        .story-slider {
+            position: relative;
+            width: 100%;
+            overflow: hidden;
+            touch-action: pan-y;
+            margin: 0 auto;
         }
 
-        .story-slides img {
+        .carousel {
+            max-width: 620px;
+        }
+
+        .story-slider {
+            max-width: 340px;
+        }
+
+        .slider-track {
+            display: flex;
+            transition: transform .45s ease;
+            will-change: transform;
+        }
+
+        .slider-slide {
+            flex: 0 0 100%;
+            min-width: 0;
+        }
+
+        .slider-slide img {
             display: block;
             width: 100%;
-            aspect-ratio: 9 / 16;
-            object-fit: cover;
+            height: auto;
+            object-fit: contain;
+            background: #E8EDE5;
         }
 
+        .carousel .slider-slide img {
+            aspect-ratio: 4 / 5;
+        }
+
+        .story-slider .slider-slide img {
+            aspect-ratio: 9 / 16;
+        }
+
+        .slider-controls {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 14px;
+            margin-top: 16px;
+        }
+
+        .slider-arrows {
+            display: flex;
+            gap: 8px;
+        }
+
+        .slider-arrow {
+            width: 36px;
+            height: 36px;
+            border: 1px solid #B9C4B8;
+            border-radius: 50%;
+            background: transparent;
+            color: var(--fl-green);
+            font-size: 18px;
+            cursor: pointer;
+            transition: .2s ease;
+        }
+
+        .slider-arrow:hover {
+            background: var(--fl-green);
+            color: white;
+        }
+
+        .slider-dots {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 7px;
+        }
+
+        .slider-dot {
+            width: 7px;
+            height: 7px;
+            padding: 0;
+            border: 0;
+            border-radius: 20px;
+            background: #C9D1C7;
+            cursor: pointer;
+            transition: .2s ease;
+        }
+
+        .slider-dot.active {
+            width: 19px;
+            background: var(--fl-green);
+        }
+
+        .slide-count {
+            min-width: 38px;
+            text-align: right;
+            color: var(--fl-muted);
+            font-size: 11px;
+        }
+
+        .carousel-caption,
         .story-caption {
             color: var(--fl-muted);
             font-size: 11px;
@@ -446,15 +509,17 @@
                 grid-template-columns: 1fr;
             }
 
-            .static-grid,
-            .carousel-slides {
+            .static-grid {
                 grid-template-columns: repeat(2, 1fr);
                 gap: 10px;
             }
 
-            .story-slides {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 10px;
+            .carousel {
+                max-width: 100%;
+            }
+
+            .story-slider {
+                max-width: min(100%, 340px);
             }
 
             .reel-grid {
@@ -474,8 +539,7 @@
         }
 
         @media (max-width: 420px) {
-            .static-grid,
-            .carousel-slides {
+            .static-grid {
                 gap: 7px;
             }
 
@@ -745,108 +809,105 @@
                 </div>
 
 
-                 <!-- CAROUSELS -->
-    <section class="case-section container">
-      <div class="section-heading">
-        <div class="eyebrow">04 / Multi-slide Content</div>
-        <h2>Carousels</h2>
-        <p>Swipe through each project to explore the complete six-slide design.</p>
-      </div>
+                <!-- CAROUSEL PROJECT 01 -->
 
-      <div class="slider-project">
-        <h3 class="slider-title">Carousel 01</h3>
-        <div class="slider" data-slider>
-          <div class="slider-track">
-            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-01.jpg" alt="Carousel 1 slide 1"></div>
-            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-02.jpg" alt="Carousel 1 slide 2"></div>
-            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-03.jpg" alt="Carousel 1 slide 3"></div>
-            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-04.jpg" alt="Carousel 1 slide 4"></div>
-            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-05.jpg" alt="Carousel 1 slide 5"></div>
-            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-06.jpg" alt="Carousel 1 slide 6"></div>
-          </div>
-        </div>
-        <div class="slider-controls">
-          <div class="slider-arrows">
-            <button class="slider-arrow prev" aria-label="Previous slide">←</button>
-            <button class="slider-arrow next" aria-label="Next slide">→</button>
-          </div>
-          <div class="slider-dots"></div>
-          <div class="slide-count">1 / 6</div>
-        </div>
-      </div>
+                <div class="carousel-project">
 
-      <div class="slider-project">
-        <h3 class="slider-title">Carousel 02</h3>
-        <div class="slider" data-slider>
-          <div class="slider-track">
-            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-01.jpg" alt="Carousel 2 slide 1"></div>
-            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-02.jpg" alt="Carousel 2 slide 2"></div>
-            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-03.jpg" alt="Carousel 2 slide 3"></div>
-            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-04.jpg" alt="Carousel 2 slide 4"></div>
-            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-05.jpg" alt="Carousel 2 slide 5"></div>
-            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-06.jpg" alt="Carousel 2 slide 6"></div>
-          </div>
-        </div>
-        <div class="slider-controls">
-          <div class="slider-arrows">
-            <button class="slider-arrow prev" aria-label="Previous slide">←</button>
-            <button class="slider-arrow next" aria-label="Next slide">→</button>
-          </div>
-          <div class="slider-dots"></div>
-          <div class="slide-count">1 / 6</div>
-        </div>
-      </div>
-    </section>
+                    <p class="carousel-title">
+                        Carousel 01 — Six-slide campaign
+                    </p>
+
+                    <div class="carousel"
+                         data-prefix="images/freelink/carousel-01/slide-"
+                         data-count="6"
+                         data-extension=".jpg"
+                         data-alt="Freelink carousel 1 slide">
+                    </div>
+
+                    <p class="carousel-caption">
+                        Six slides · Concept, storytelling and visual design
+                    </p>
+
+                </div>
 
 
-             <!-- STORIES -->
-    <section class="case-section container">
-      <div class="section-heading">
-        <div class="eyebrow">05 / Instagram Stories</div>
-        <h2>Stories</h2>
-        <p>Four-frame story sequences created to build curiosity and encourage engagement.</p>
-      </div>
+                <!-- CAROUSEL PROJECT 02 -->
 
-      <div class="slider-project">
-        <h3 class="slider-title">Story Sequence 01</h3>
-        <div class="slider" data-slider>
-          <div class="slider-track">
-            <div class="slider-slide"><img src="images/freelink/stories/story-01/slide-01.jpg" alt="Story 1 slide 1"></div>
-            <div class="slider-slide"><img src="images/freelink/stories/story-01/slide-02.jpg" alt="Story 1 slide 2"></div>
-            <div class="slider-slide"><img src="images/freelink/stories/story-01/slide-03.jpg" alt="Story 1 slide 3"></div>
-            <div class="slider-slide"><img src="images/freelink/stories/story-01/slide-04.jpg" alt="Story 1 slide 4"></div>
-          </div>
-        </div>
-        <div class="slider-controls">
-          <div class="slider-arrows">
-            <button class="slider-arrow prev" aria-label="Previous slide">←</button>
-            <button class="slider-arrow next" aria-label="Next slide">→</button>
-          </div>
-          <div class="slider-dots"></div>
-          <div class="slide-count">1 / 4</div>
-        </div>
-      </div>
+                <div class="carousel-project">
 
-      <div class="slider-project">
-        <h3 class="slider-title">Story Sequence 02</h3>
-        <div class="slider" data-slider>
-          <div class="slider-track">
-            <div class="slider-slide"><img src="images/freelink/stories/story-02/slide-01.jpg" alt="Story 2 slide 1"></div>
-            <div class="slider-slide"><img src="images/freelink/stories/story-02/slide-02.jpg" alt="Story 2 slide 2"></div>
-            <div class="slider-slide"><img src="images/freelink/stories/story-02/slide-03.jpg" alt="Story 2 slide 3"></div>
-            <div class="slider-slide"><img src="images/freelink/stories/story-02/slide-04.jpg" alt="Story 2 slide 4"></div>
-          </div>
-        </div>
-        <div class="slider-controls">
-          <div class="slider-arrows">
-            <button class="slider-arrow prev" aria-label="Previous slide">←</button>
-            <button class="slider-arrow next" aria-label="Next slide">→</button>
-          </div>
-          <div class="slider-dots"></div>
-          <div class="slide-count">1 / 4</div>
-        </div>
-      </div>
-    </section>
+                    <p class="carousel-title">
+                        Carousel 02 — Six-slide campaign
+                    </p>
+
+                    <div class="carousel"
+                         data-prefix="images/freelink/carousel-02/slide-"
+                         data-count="6"
+                         data-extension=".jpg"
+                         data-alt="Freelink carousel 2 slide">
+                    </div>
+
+                    <p class="carousel-caption">
+                        Six slides · Concept, storytelling and visual design
+                    </p>
+
+                </div>
+            </div>
+
+
+            <!-- STORIES -->
+
+            <div class="work-category">
+
+                <div class="category-heading">
+                    <h3>Instagram Stories</h3>
+                    <span>03 / SEQUENTIAL CONTENT</span>
+                </div>
+
+
+                <!-- STORY SEQUENCE 01 -->
+
+                <div class="story-project">
+
+                    <p class="story-title">
+                        Story Sequence 01 — Four slides
+                    </p>
+
+                    <div class="story-slider"
+                         data-prefix="images/freelink/stories/story-01/slide-"
+                         data-count="4"
+                         data-extension=".jpg"
+                         data-alt="Freelink story sequence 1 slide">
+                    </div>
+
+                    <p class="story-caption">
+                        Four slides · A connected Instagram story sequence
+                    </p>
+
+                </div>
+
+
+                <!-- STORY SEQUENCE 02 -->
+
+                <div class="story-project">
+
+                    <p class="story-title">
+                        Story Sequence 02 — Four slides
+                    </p>
+
+                    <div class="story-slider"
+                         data-prefix="images/freelink/stories/story-02/slide-"
+                         data-count="4"
+                         data-extension=".jpg"
+                         data-alt="Freelink story sequence 2 slide">
+                    </div>
+
+                    <p class="story-caption">
+                        Four slides · A connected Instagram story sequence
+                    </p>
+
+                </div>
+            </div>
+
 
             <!-- REELS -->
 
@@ -984,6 +1045,107 @@
 
     </footer>
 
+
+
+    <script>
+        // Build each carousel and story slider from its data attributes.
+        document.querySelectorAll(".carousel, .story-slider").forEach((slider) => {
+            const prefix = slider.dataset.prefix;
+            const total = Number(slider.dataset.count);
+            const extension = slider.dataset.extension || ".jpg";
+            const altText = slider.dataset.alt || "Portfolio slide";
+
+            const track = document.createElement("div");
+            track.className = "slider-track";
+
+            for (let i = 1; i <= total; i++) {
+                const slide = document.createElement("div");
+                slide.className = "slider-slide";
+
+                const img = document.createElement("img");
+                img.src = prefix + String(i).padStart(2, "0") + extension;
+                img.alt = altText + " " + i;
+                img.loading = "lazy";
+
+                slide.appendChild(img);
+                track.appendChild(slide);
+            }
+
+            slider.appendChild(track);
+
+            const controls = document.createElement("div");
+            controls.className = "slider-controls";
+
+            const arrows = document.createElement("div");
+            arrows.className = "slider-arrows";
+
+            const previous = document.createElement("button");
+            previous.className = "slider-arrow";
+            previous.type = "button";
+            previous.setAttribute("aria-label", "Previous slide");
+            previous.textContent = "←";
+
+            const next = document.createElement("button");
+            next.className = "slider-arrow";
+            next.type = "button";
+            next.setAttribute("aria-label", "Next slide");
+            next.textContent = "→";
+
+            arrows.append(previous, next);
+
+            const dots = document.createElement("div");
+            dots.className = "slider-dots";
+
+            const count = document.createElement("span");
+            count.className = "slide-count";
+
+            controls.append(arrows, dots, count);
+            slider.insertAdjacentElement("afterend", controls);
+
+            let current = 0;
+            let touchStartX = 0;
+            let touchEndX = 0;
+
+            function showSlide(index) {
+                current = (index + total) % total;
+                track.style.transform = `translateX(-${current * 100}%)`;
+
+                dots.querySelectorAll(".slider-dot").forEach((dot, dotIndex) => {
+                    dot.classList.toggle("active", dotIndex === current);
+                    dot.setAttribute("aria-current", dotIndex === current ? "true" : "false");
+                });
+
+                count.textContent = `${current + 1} / ${total}`;
+            }
+
+            for (let i = 0; i < total; i++) {
+                const dot = document.createElement("button");
+                dot.type = "button";
+                dot.className = "slider-dot";
+                dot.setAttribute("aria-label", "Go to slide " + (i + 1));
+                dot.addEventListener("click", () => showSlide(i));
+                dots.appendChild(dot);
+            }
+
+            previous.addEventListener("click", () => showSlide(current - 1));
+            next.addEventListener("click", () => showSlide(current + 1));
+
+            slider.addEventListener("touchstart", (event) => {
+                touchStartX = event.changedTouches[0].screenX;
+            }, { passive: true });
+
+            slider.addEventListener("touchend", (event) => {
+                touchEndX = event.changedTouches[0].screenX;
+                const distance = touchStartX - touchEndX;
+
+                if (Math.abs(distance) > 45) {
+                    showSlide(current + (distance > 0 ? 1 : -1));
+                }
+            }, { passive: true });
+
+            showSlide(0);
+        });
+    </script>
 
     <script src="script.js"></script>
 
