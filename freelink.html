@@ -2,1037 +2,617 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <meta name="description" content="Freelink case study by Aniqa Rizwan, featuring graphic design, social media management and content creation.">
-
-    <title>Freelink — Case Study | Aniqa Rizwan</title>
-
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
-
-    <link rel="stylesheet" href="style.css">
-
-    <style>
-        :root {
-            --fl-green: #1B4332;
-            --fl-deep: #0F2419;
-            --fl-cream: #F4F7F2;
-            --fl-sage: #DCEBCA;
-            --fl-muted: #777D75;
-            --fl-border: #E2E5DD;
-        }
-
-        body {
-            background: #F7F7F2;
-        }
-
-        /* HERO */
-
-        .case-hero {
-            background: var(--fl-deep);
-            color: var(--fl-cream);
-            padding: 105px 0 75px;
-        }
-
-        .case-hero .eyebrow {
-            color: #B8C9B1;
-        }
-
-        .case-hero h1 {
-            font-family: 'Instrument Serif', serif;
-            font-size: clamp(75px, 12vw, 150px);
-            line-height: .9;
-            font-weight: 400;
-            letter-spacing: -3px;
-        }
-
-        .case-hero h1 span {
-            color: var(--fl-sage);
-        }
-
-        .hero-intro {
-            max-width: 530px;
-            margin-top: 30px;
-            color: #D4DED2;
-            font-size: 15px;
-            line-height: 1.8;
-        }
-
-        .case-meta {
-            display: flex;
-            flex-wrap: wrap;
-            gap: 40px;
-            margin-top: 65px;
-            padding-top: 25px;
-            border-top: 1px solid #45604D;
-        }
-
-        .meta-item small {
-            display: block;
-            color: #A9B9A5;
-            font-size: 9px;
-            letter-spacing: 1.5px;
-            margin-bottom: 8px;
-        }
-
-        .meta-item p {
-            font-size: 12px;
-        }
-
-        /* BRAND COVER */
-
-        .case-cover {
-            background: var(--fl-green);
-            padding: 65px 20px;
-            text-align: center;
-            color: var(--fl-cream);
-            margin: 65px 0 90px;
-        }
-
-        .cover-infinity {
-            font-family: 'Instrument Serif', serif;
-            font-size: clamp(110px, 20vw, 220px);
-            color: var(--fl-sage);
-            line-height: 1;
-        }
-
-        .cover-name {
-            font-size: 14px;
-            font-weight: 700;
-            letter-spacing: 8px;
-        }
-
-        .cover-tagline {
-            font-family: 'Instrument Serif', serif;
-            font-size: clamp(25px, 4vw, 42px);
-            margin-top: 22px;
-        }
-
-        /* GENERAL SECTIONS */
-
-        .case-section {
-            padding: 85px 0;
-        }
-
-        .case-grid {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 70px;
-        }
-
-        .case-heading {
-            font-family: 'Instrument Serif', serif;
-            font-size: clamp(43px, 5vw, 65px);
-            font-weight: 400;
-            line-height: 1.05;
-        }
-
-        .case-heading span {
-            color: #82937B;
-        }
-
-        .case-copy {
-            color: #646B63;
-            font-size: 14px;
-            line-height: 1.9;
-        }
-
-        .case-copy p + p {
-            margin-top: 18px;
-        }
-
-        /* ROLE */
-
-        .role-section {
-            background: #E8EDE5;
-        }
-
-        .role-list {
-            display: grid;
-            grid-template-columns: 1fr 1fr;
-            gap: 1px;
-            background: #D5DDD1;
-            margin-top: 45px;
-        }
-
-        .role-item {
-            background: #E8EDE5;
-            padding: 28px;
-        }
-
-        .role-item span {
-            font-size: 10px;
-            color: #788675;
-            letter-spacing: 1px;
-        }
-
-        .role-item h3 {
-            font-family: 'Instrument Serif', serif;
-            font-size: 27px;
-            font-weight: 400;
-            margin-top: 8px;
-        }
-
-        .role-item p {
-            font-size: 12px;
-            color: #697167;
-            margin-top: 8px;
-        }
-
-        /* WORK SECTION */
-
-        .work-section {
-            padding: 100px 0;
-        }
-
-        .work-intro {
-            max-width: 530px;
-            color: var(--fl-muted);
-            font-size: 13px;
-            line-height: 1.8;
-            margin-top: 18px;
-        }
-
-        .work-category {
-            margin-top: 75px;
-        }
-
-        .category-heading {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            border-bottom: 1px solid var(--fl-border);
-            padding-bottom: 15px;
-            margin-bottom: 25px;
-        }
-
-        .category-heading h3 {
-            font-family: 'Instrument Serif', serif;
-            font-size: 34px;
-            font-weight: 400;
-        }
-
-        .category-heading span {
-            color: var(--fl-muted);
-            font-size: 10px;
-            letter-spacing: 1px;
-        }
-
-        /* STATIC POSTS */
-
-        .static-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 18px;
-        }
-
-        .static-grid img {
-            width: 100%;
-            aspect-ratio: 4 / 5;
-            object-fit: cover;
-            display: block;
-        }
-
-        /* CAROUSEL PROJECTS */
-
-        .carousel-project {
-            margin-bottom: 55px;
-        }
-
-        .carousel-title {
-            font-size: 12px;
-            font-weight: 600;
-            margin-bottom: 15px;
-        }
-
-        .carousel-slides {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 14px;
-        }
-
-        .carousel-slides img {
-            width: 100%;
-            aspect-ratio: 4 / 5;
-            object-fit: cover;
-            display: block;
-        }
-
-        .carousel-caption {
-            color: var(--fl-muted);
-            font-size: 11px;
-            margin-top: 12px;
-        }
-
-        /* STORY SEQUENCES */
-
-        .story-project {
-            margin-bottom: 55px;
-        }
-
-        .story-title {
-            font-size: 12px;
-            font-weight: 600;
-            margin-bottom: 15px;
-        }
-
-        .story-slides {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 14px;
-        }
-
-        .story-slides img {
-            display: block;
-            width: 100%;
-            aspect-ratio: 9 / 16;
-            object-fit: cover;
-        }
-
-        .story-caption {
-            color: var(--fl-muted);
-            font-size: 11px;
-            margin-top: 12px;
-        }
-
-        /* REELS */
-
-        .reel-grid {
-            display: grid;
-            grid-template-columns: repeat(3, 1fr);
-            gap: 18px;
-        }
-
-        .reel-card {
-            aspect-ratio: 9 / 16;
-            background: #E7EBE3;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-            text-align: center;
-            padding: 20px;
-            color: #52634F;
-        }
-
-        .reel-play {
-            width: 55px;
-            height: 55px;
-            border: 1px solid #82937B;
-            border-radius: 50%;
-            display: grid;
-            place-items: center;
-            margin-bottom: 20px;
-        }
-
-        .reel-card strong {
-            font-size: 11px;
-            letter-spacing: 1px;
-        }
-
-        .reel-card p {
-            font-size: 11px;
-            margin-top: 10px;
-        }
-
-        .reel-link {
-            display: inline-block;
-            margin-top: 15px;
-            font-size: 11px;
-            text-decoration: underline;
-        }
-
-        /* APPROACH */
-
-        .approach-section {
-            background: var(--fl-deep);
-            color: white;
-        }
-
-        .approach-section .eyebrow {
-            color: #B8C9B1;
-        }
-
-        .approach-section .case-heading span {
-            color: var(--fl-sage);
-        }
-
-        .approach-list {
-            margin-top: 35px;
-        }
-
-        .approach-item {
-            padding: 22px 0;
-            border-bottom: 1px solid #385143;
-            display: flex;
-            justify-content: space-between;
-            gap: 20px;
-        }
-
-        .approach-item h3 {
-            font-family: 'Instrument Serif', serif;
-            font-size: 25px;
-            font-weight: 400;
-        }
-
-        .approach-item p {
-            max-width: 330px;
-            color: #B8C5B5;
-            font-size: 12px;
-        }
-
-        /* CLOSING */
-
-        .case-closing {
-            text-align: center;
-            padding: 110px 0;
-        }
-
-        .case-closing h2 {
-            font-family: 'Instrument Serif', serif;
-            font-size: clamp(45px, 7vw, 78px);
-            font-weight: 400;
-            line-height: 1.05;
-        }
-
-        .case-closing h2 span {
-            color: #82937B;
-        }
-
-        .case-closing p {
-            max-width: 450px;
-            margin: 22px auto 30px;
-            color: var(--fl-muted);
-            font-size: 13px;
-        }
-
-        .case-footer {
-            padding: 25px 0;
-            border-top: 1px solid var(--fl-border);
-        }
-
-        .case-footer-inner {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-        }
-
-        .case-footer p {
-            color: var(--fl-muted);
-            font-size: 11px;
-        }
-
-        /* RESPONSIVE */
-
-        @media (max-width: 768px) {
-            .case-hero {
-                padding: 80px 0 60px;
-            }
-
-            .case-meta {
-                gap: 25px;
-            }
-
-            .case-grid {
-                grid-template-columns: 1fr;
-                gap: 30px;
-            }
-
-            .role-list {
-                grid-template-columns: 1fr;
-            }
-
-            .static-grid,
-            .carousel-slides {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 10px;
-            }
-
-            .story-slides {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 10px;
-            }
-
-            .reel-grid {
-                grid-template-columns: repeat(2, 1fr);
-                gap: 10px;
-            }
-
-            .approach-item {
-                flex-direction: column;
-            }
-
-            .case-footer-inner {
-                flex-direction: column;
-                gap: 12px;
-                text-align: center;
-            }
-        }
-
-        @media (max-width: 420px) {
-            .static-grid,
-            .carousel-slides {
-                gap: 7px;
-            }
-
-            .category-heading h3 {
-                font-size: 29px;
-            }
-
-            .category-heading span {
-                font-size: 8px;
-            }
-        }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Freelink | Portfolio Case Study — Aniqa Rizwan</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    :root {
+      --forest: #1B4332;
+      --deep-forest: #0F2419;
+      --cream: #F4F7F2;
+      --sage: #517970;
+      --pale-sage: #DCEBCA;
+    }
+
+    body {
+      background: var(--cream);
+      color: var(--deep-forest);
+    }
+
+    .case-hero {
+      padding: 100px 0 70px;
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--sage);
+      margin-bottom: 20px;
+    }
+
+    .case-hero h1 {
+      font-size: clamp(48px, 8vw, 100px);
+      line-height: .95;
+      margin-bottom: 25px;
+    }
+
+    .case-hero p {
+      max-width: 600px;
+      line-height: 1.8;
+      font-size: 17px;
+    }
+
+    .project-meta {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+      padding: 30px 0;
+      margin-top: 45px;
+      border-top: 1px solid #d5ddd4;
+      border-bottom: 1px solid #d5ddd4;
+    }
+
+    .meta-item span {
+      display: block;
+      font-size: 11px;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--sage);
+      margin-bottom: 9px;
+    }
+
+    .meta-item strong {
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    .case-section {
+      padding: 75px 0;
+    }
+
+    .section-heading {
+      margin-bottom: 35px;
+    }
+
+    .section-heading h2 {
+      font-size: clamp(32px, 5vw, 55px);
+      margin: 10px 0;
+    }
+
+    .section-heading p {
+      max-width: 580px;
+      line-height: 1.7;
+      color: #64736b;
+    }
+
+    .brand-cover {
+      background: var(--deep-forest);
+      color: var(--cream);
+      min-height: 350px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      border-radius: 4px;
+      margin: 35px 0;
+    }
+
+    .brand-symbol {
+      font-size: 100px;
+      line-height: 1;
+      color: var(--pale-sage);
+    }
+
+    .brand-cover h2 {
+      font-size: 48px;
+      margin: 12px 0;
+    }
+
+    .brand-cover p {
+      letter-spacing: 2px;
+      font-size: 11px;
+      text-transform: uppercase;
+      color: #b9c9bc;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+    }
+
+    .about-grid p {
+      line-height: 1.9;
+      color: #53645b;
+    }
+
+    .work-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .static-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .static-grid img,
+    .reel-grid img {
+      width: 100%;
+      display: block;
+      object-fit: cover;
+    }
+
+    .static-grid img {
+      aspect-ratio: 4 / 5;
+    }
+
+    .slider-project {
+      margin-bottom: 65px;
+    }
+
+    .slider-title {
+      font-size: 20px;
+      margin-bottom: 18px;
+    }
+
+    .slider {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      touch-action: pan-y;
+    }
+
+    .slider-track {
+      display: flex;
+      transition: transform .45s ease;
+      will-change: transform;
+    }
+
+    .slider-slide {
+      flex: 0 0 100%;
+      min-width: 0;
+    }
+
+    .slider-slide img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: contain;
+      background: #e7ece5;
+    }
+
+    .slider-controls {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-top: 17px;
+      gap: 15px;
+    }
+
+    .slider-arrows {
+      display: flex;
+      gap: 10px;
+    }
+
+    .slider-arrow {
+      width: 40px;
+      height: 40px;
+      border: 1px solid #aab8ad;
+      border-radius: 50%;
+      background: transparent;
+      color: var(--deep-forest);
+      cursor: pointer;
+      font-size: 18px;
+      transition: .2s;
+    }
+
+    .slider-arrow:hover {
+      background: var(--forest);
+      color: white;
+      border-color: var(--forest);
+    }
+
+    .slider-dots {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .slider-dot {
+      width: 7px;
+      height: 7px;
+      border: none;
+      padding: 0;
+      border-radius: 50%;
+      background: #c4cec5;
+      cursor: pointer;
+    }
+
+    .slider-dot.active {
+      background: var(--forest);
+      width: 19px;
+      border-radius: 10px;
+    }
+
+    .slide-count {
+      font-size: 12px;
+      color: #64736b;
+      min-width: 40px;
+      text-align: right;
+    }
+
+    .reel-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .reel-card {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .reel-card img {
+      aspect-ratio: 9 / 16;
+      background: #e0e8df;
+    }
+
+    .reel-card p {
+      margin-top: 12px;
+      font-size: 14px;
+    }
+
+    .closing {
+      background: var(--deep-forest);
+      color: var(--cream);
+      padding: 80px 30px;
+      text-align: center;
+      margin-top: 50px;
+    }
+
+    .closing h2 {
+      font-size: clamp(35px, 6vw, 65px);
+      margin-bottom: 15px;
+    }
+
+    .closing p {
+      color: #bdcbbf;
+      line-height: 1.7;
+    }
+
+    @media (max-width: 700px) {
+      .case-hero {
+        padding: 70px 0 45px;
+      }
+
+      .project-meta {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .about-grid,
+      .work-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+      }
+
+      .static-grid,
+      .reel-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+      }
+
+      .case-section {
+        padding: 50px 0;
+      }
+
+      .slider-arrow {
+        width: 35px;
+        height: 35px;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
-    <!-- NAVIGATION -->
-
-    <header class="header">
-        <nav class="navbar container">
-
-            <a href="index.html" class="logo">Aniqa<span>.</span></a>
-
-            <button class="menu-toggle" id="menuToggle"
-                aria-label="Toggle navigation" aria-expanded="false">
-                <span></span>
-                <span></span>
-            </button>
-
-            <ul class="nav-links" id="navLinks">
-                <li><a href="index.html">Home</a></li>
-                <li><a href="index.html#about">About</a></li>
-                <li><a href="index.html#work">Work</a></li>
-                <li><a href="index.html#experience">Experience</a></li>
-                <li><a href="index.html#contact">Contact</a></li>
-            </ul>
-
-        </nav>
-    </header>
-
-
-    <main>
-
-        <!-- HERO -->
-
-        <section class="case-hero">
-            <div class="container">
-
-                <p class="eyebrow">
-                    SELECTED PROFESSIONAL EXPERIENCE · 01
-                </p>
-
-                <h1>Free<span>link.</span></h1>
-
-                <p class="hero-intro">
-                    Building a digital presence through thoughtful design,
-                    creative content and consistent brand communication.
-                </p>
-
-                <div class="case-meta">
-
-                    <div class="meta-item">
-                        <small>BRAND</small>
-                        <p>Freelink</p>
-                    </div>
-
-                    <div class="meta-item">
-                        <small>MY ROLE</small>
-                        <p>Social Media Manager & Graphic Designer</p>
-                    </div>
-
-                    <div class="meta-item">
-                        <small>INDUSTRY</small>
-                        <p>Freelancing & Talent Connection</p>
-                    </div>
-
-                    <div class="meta-item">
-                        <small>WORK</small>
-                        <p>Content · Design · Communication</p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-
-        <!-- BRAND COVER -->
-
-        <section class="container">
-
-            <div class="case-cover">
-
-                <div class="cover-infinity">∞</div>
-
-                <div class="cover-name">FREELINK</div>
-
-                <p class="cover-tagline">
-                    Find talent. Find work. Match smarter.
-                </p>
-
-            </div>
-
-        </section>
-
-
-        <!-- ABOUT THE BRAND -->
-
-        <section class="case-section container">
-
-            <div class="case-grid">
-
-                <div>
-                    <p class="eyebrow">01 / THE BRAND</p>
-
-                    <h2 class="case-heading">
-                        Connecting people<br>
-                        with <span>opportunity.</span>
-                    </h2>
-                </div>
-
-                <div class="case-copy">
-
-                    <p>
-                        Freelink is a platform that connects freelancers
-                        with businesses looking for the right talent.
-                    </p>
-
-                    <p>
-                        The brand focuses on making professional connections
-                        simpler by helping freelancers find opportunities
-                        and businesses discover suitable talent.
-                    </p>
-
-                    <p>
-                        Its communication is built around trust, clarity,
-                        opportunity and meaningful professional connections.
-                    </p>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- MY ROLE -->
-
-        <section class="case-section role-section">
-
-            <div class="container">
-
-                <p class="eyebrow">02 / MY CONTRIBUTION</p>
-
-                <div class="case-grid">
-
-                    <div>
-                        <h2 class="case-heading">
-                            My role in<br>
-                            the <span>journey.</span>
-                        </h2>
-                    </div>
-
-                    <div class="case-copy">
-                        <p>
-                            As a Social Media Manager and Graphic Designer,
-                            I contribute to Freelink's digital presence
-                            through visual content and social media communication.
-                        </p>
-                    </div>
-
-                </div>
-
-                <div class="role-list">
-
-                    <div class="role-item">
-                        <span>01</span>
-                        <h3>Graphic Design</h3>
-                        <p>
-                            Designing static posts, carousel graphics
-                            and visual content.
-                        </p>
-                    </div>
-
-                    <div class="role-item">
-                        <span>02</span>
-                        <h3>Social Media Management</h3>
-                        <p>
-                            Planning and managing social media content
-                            and publishing.
-                        </p>
-                    </div>
-
-                    <div class="role-item">
-                        <span>03</span>
-                        <h3>Content Creation</h3>
-                        <p>
-                            Developing content ideas, captions
-                            and brand messaging.
-                        </p>
-                    </div>
-
-                    <div class="role-item">
-                        <span>04</span>
-                        <h3>Brand Communication</h3>
-                        <p>
-                            Maintaining a consistent visual
-                            and communication style.
-                        </p>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- CREATIVE WORK -->
-
-        <section class="work-section container">
-
-            <p class="eyebrow">03 / THE CREATIVE WORK</p>
-
-            <h2 class="case-heading">
-                Ideas into<br>
-                <span>visual stories.</span>
-            </h2>
-
-            <p class="work-intro">
-                A selection of social media content and creative work
-                developed for Freelink.
-            </p>
-
-
-            <!-- STATIC POSTS -->
-
-            <div class="work-category">
-
-                <div class="category-heading">
-                    <h3>Static Posts</h3>
-                    <span>01 / GRAPHIC DESIGN</span>
-                </div>
-
-                <div class="static-grid">
-
-                    <img src="images/freelink/static-01.jpg"
-                        alt="Freelink static social media design 1">
-
-                    <img src="images/freelink/static-02.jpg"
-                        alt="Freelink static social media design 2">
-
-                    <img src="images/freelink/static-03.jpg"
-                        alt="Freelink static social media design 3">
-
-                </div>
-
-            </div>
-
-
-            <!-- CAROUSELS -->
-
-            <div class="work-category">
-
-                <div class="category-heading">
-                    <h3>Carousels</h3>
-                    <span>02 / STORYTELLING</span>
-                </div>
-
-
-                <!-- CAROUSEL PROJECT 01 -->
-
-                <div class="carousel-project">
-
-                    <p class="carousel-title">
-                        Carousel 01 — Six-slide campaign
-                    </p>
-
-                    <div class="carousel-slides">
-
-                        <img src="images/freelink/carousel-01/slide-01.jpg"
-                            alt="Freelink carousel 1 slide 1">
-
-                        <img src="images/freelink/carousel-01/slide-02.jpg"
-                            alt="Freelink carousel 1 slide 2">
-
-                        <img src="images/freelink/carousel-01/slide-03.jpg"
-                            alt="Freelink carousel 1 slide 3">
-
-                        <img src="images/freelink/carousel-01/slide-04.jpg"
-                            alt="Freelink carousel 1 slide 4">
-
-                        <img src="images/freelink/carousel-01/slide-05.jpg"
-                            alt="Freelink carousel 1 slide 5">
-
-                        <img src="images/freelink/carousel-01/slide-06.jpg"
-                            alt="Freelink carousel 1 slide 6">
-
-                    </div>
-
-                    <p class="carousel-caption">
-                        Six slides · Concept, storytelling and visual design
-                    </p>
-
-                </div>
-
-
-                <!-- CAROUSEL PROJECT 02 -->
-
-                <div class="carousel-project">
-
-                    <p class="carousel-title">
-                        Carousel 02 — Six-slide campaign
-                    </p>
-
-                    <div class="carousel-slides">
-
-                        <img src="images/freelink/carousel-02/slide-01.jpg"
-                            alt="Freelink carousel 2 slide 1">
-
-                        <img src="images/freelink/carousel-02/slide-02.jpg"
-                            alt="Freelink carousel 2 slide 2">
-
-                        <img src="images/freelink/carousel-02/slide-03.jpg"
-                            alt="Freelink carousel 2 slide 3">
-
-                        <img src="images/freelink/carousel-02/slide-04.jpg"
-                            alt="Freelink carousel 2 slide 4">
-
-                        <img src="images/freelink/carousel-02/slide-05.jpg"
-                            alt="Freelink carousel 2 slide 5">
-
-                        <img src="images/freelink/carousel-02/slide-06.jpg"
-                            alt="Freelink carousel 2 slide 6">
-
-                    </div>
-
-                    <p class="carousel-caption">
-                        Six slides · Concept, storytelling and visual design
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <!-- STORIES -->
-
-            <div class="work-category">
-
-                <div class="category-heading">
-                    <h3>Instagram Stories</h3>
-                    <span>03 / SEQUENTIAL CONTENT</span>
-                </div>
-
-
-                <!-- STORY SEQUENCE 01 -->
-
-                <div class="story-project">
-
-                    <p class="story-title">
-                        Story Sequence 01 — Four slides
-                    </p>
-
-                    <div class="story-slides">
-
-                        <img src="images/freelink/stories/story-01/slide-01.jpg"
-                            alt="Freelink story sequence 1 slide 1">
-
-                        <img src="images/freelink/stories/story-01/slide-02.jpg"
-                            alt="Freelink story sequence 1 slide 2">
-
-                        <img src="images/freelink/stories/story-01/slide-03.jpg"
-                            alt="Freelink story sequence 1 slide 3">
-
-                        <img src="images/freelink/stories/story-01/slide-04.jpg"
-                            alt="Freelink story sequence 1 slide 4">
-
-                    </div>
-
-                    <p class="story-caption">
-                        Four slides · A connected Instagram story sequence
-                    </p>
-
-                </div>
-
-
-                <!-- STORY SEQUENCE 02 -->
-
-                <div class="story-project">
-
-                    <p class="story-title">
-                        Story Sequence 02 — Four slides
-                    </p>
-
-                    <div class="story-slides">
-
-                        <img src="images/freelink/stories/story-02/slide-01.jpg"
-                            alt="Freelink story sequence 2 slide 1">
-
-                        <img src="images/freelink/stories/story-02/slide-02.jpg"
-                            alt="Freelink story sequence 2 slide 2">
-
-                        <img src="images/freelink/stories/story-02/slide-03.jpg"
-                            alt="Freelink story sequence 2 slide 3">
-
-                        <img src="images/freelink/stories/story-02/slide-04.jpg"
-                            alt="Freelink story sequence 2 slide 4">
-
-                    </div>
-
-                    <p class="story-caption">
-                        Four slides · A connected Instagram story sequence
-                    </p>
-
-                </div>
-
-            </div>
-
-
-            <!-- REELS -->
-
-            <div class="work-category">
-
-                <div class="category-heading">
-                    <h3>Reels</h3>
-                    <span>04 / VIDEO CONTENT</span>
-                </div>
-
-                <div class="reel-grid">
-
-                    <div class="reel-card">
-                        <div class="reel-play">▶</div>
-                        <strong>REEL PROJECT 01</strong>
-                        <p>Add your video preview and Instagram link.</p>
-                        <a href="#" class="reel-link">Watch reel ↗</a>
-                    </div>
-
-                    <div class="reel-card">
-                        <div class="reel-play">▶</div>
-                        <strong>REEL PROJECT 02</strong>
-                        <p>Add your video preview and Instagram link.</p>
-                        <a href="#" class="reel-link">Watch reel ↗</a>
-                    </div>
-
-                    <div class="reel-card">
-                        <div class="reel-play">▶</div>
-                        <strong>REEL PROJECT 03</strong>
-                        <p>Add your video preview and Instagram link.</p>
-                        <a href="#" class="reel-link">Watch reel ↗</a>
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- MY APPROACH -->
-
-        <section class="case-section approach-section">
-
-            <div class="container">
-
-                <p class="eyebrow">04 / MY APPROACH</p>
-
-                <div class="case-grid">
-
-                    <div>
-                        <h2 class="case-heading">
-                            More than<br>
-                            <span>just visuals.</span>
-                        </h2>
-                    </div>
-
-                    <div>
-
-                        <p class="case-copy" style="color:#B8C5B5;">
-                            Every piece of content has a purpose:
-                            communicate the brand, make ideas easier
-                            to understand and create a recognizable
-                            digital presence.
-                        </p>
-
-                        <div class="approach-list">
-
-                            <div class="approach-item">
-                                <h3>Clarity</h3>
-                                <p>Making the message easy to understand.</p>
-                            </div>
-
-                            <div class="approach-item">
-                                <h3>Consistency</h3>
-                                <p>Building a recognizable visual identity.</p>
-                            </div>
-
-                            <div class="approach-item">
-                                <h3>Creativity</h3>
-                                <p>Finding fresh ways to communicate ideas.</p>
-                            </div>
-
-                        </div>
-
-                    </div>
-
-                </div>
-
-            </div>
-
-        </section>
-
-
-        <!-- CLOSING -->
-
-        <section class="case-closing container">
-
-            <p class="eyebrow">THE END OF THIS CASE STUDY</p>
-
-            <h2>
-                Good connections<br>
-                create <span>opportunity.</span>
-            </h2>
-
-            <p>
-                This project reflects my work in social media management,
-                graphic design and creative brand communication.
-            </p>
-
-            <a href="index.html#work" class="button button-dark">
-                Back to selected work ↗
-            </a>
-
-        </section>
-
-    </main>
-
-
-    <!-- FOOTER -->
-
-    <footer class="case-footer">
-
-        <div class="container case-footer-inner">
-
-            <a href="index.html" class="logo">Aniqa<span>.</span></a>
-
-            <p>© 2026 Aniqa Rizwan. All rights reserved.</p>
-
-            <a href="index.html" class="text-link">
-                Back to portfolio ↑
-            </a>
-
+  <main>
+
+    <!-- HERO -->
+    <section class="case-hero">
+      <div class="container">
+        <div class="eyebrow">Selected Work / Social Media</div>
+        <h1>Freelink<span>.</span></h1>
+        <p>
+          Building a digital presence for a platform that connects
+          freelancers with businesses through meaningful opportunities.
+        </p>
+
+        <div class="project-meta">
+          <div class="meta-item">
+            <span>Project</span>
+            <strong>Freelink</strong>
+          </div>
+          <div class="meta-item">
+            <span>My Role</span>
+            <strong>Social Media Manager & Graphic Designer</strong>
+          </div>
+          <div class="meta-item">
+            <span>Focus</span>
+            <strong>Brand Awareness & Content Creation</strong>
+          </div>
         </div>
+      </div>
+    </section>
 
-    </footer>
+    <!-- BRAND COVER -->
+    <section class="container">
+      <div class="brand-cover">
+        <div class="brand-symbol">∞</div>
+        <h2>Freelink</h2>
+        <p>Find talent. Find work. Match smarter.</p>
+      </div>
+    </section>
 
+    <!-- ABOUT -->
+    <section class="case-section container">
+      <div class="section-heading">
+        <div class="eyebrow">01 / Overview</div>
+        <h2>About the brand</h2>
+      </div>
 
-    <script src="script.js"></script>
+      <div class="about-grid">
+        <p>
+          Freelink is a platform that connects freelancers and businesses.
+          It helps businesses discover suitable talent and gives freelancers
+          access to meaningful work opportunities.
+        </p>
+        <p>
+          The goal of its social media presence was to build recognition,
+          communicate the platform's value and create a consistent visual
+          identity through engaging content.
+        </p>
+      </div>
+    </section>
+
+    <!-- MY ROLE -->
+    <section class="case-section container">
+      <div class="section-heading">
+        <div class="eyebrow">02 / Contribution</div>
+        <h2>What I worked on</h2>
+      </div>
+
+      <div class="work-grid">
+        <div>
+          <h3>Social Media Management</h3>
+          <p>Content planning, platform presence and brand communication.</p>
+        </div>
+        <div>
+          <h3>Graphic Design</h3>
+          <p>Designing visual content aligned with Freelink's identity.</p>
+        </div>
+        <div>
+          <h3>Content Creation</h3>
+          <p>Developing creative concepts for posts, carousels and stories.</p>
+        </div>
+        <div>
+          <h3>Brand Consistency</h3>
+          <p>Maintaining a recognizable visual language across content.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATIC POSTS -->
+    <section class="case-section container">
+      <div class="section-heading">
+        <div class="eyebrow">03 / Selected Work</div>
+        <h2>Static posts</h2>
+        <p>Visual concepts designed to communicate Freelink's message clearly.</p>
+      </div>
+
+      <div class="static-grid">
+        <img src="images/freelink/static-01.jpg" alt="Freelink static post 1">
+        <img src="images/freelink/static-02.jpg" alt="Freelink static post 2">
+        <img src="images/freelink/static-03.jpg" alt="Freelink static post 3">
+      </div>
+    </section>
+
+    <!-- CAROUSELS -->
+    <section class="case-section container">
+      <div class="section-heading">
+        <div class="eyebrow">04 / Multi-slide Content</div>
+        <h2>Carousels</h2>
+        <p>Swipe through each project to explore the complete six-slide design.</p>
+      </div>
+
+      <div class="slider-project">
+        <h3 class="slider-title">Carousel 01</h3>
+        <div class="slider" data-slider>
+          <div class="slider-track">
+            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-01.jpg" alt="Carousel 1 slide 1"></div>
+            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-02.jpg" alt="Carousel 1 slide 2"></div>
+            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-03.jpg" alt="Carousel 1 slide 3"></div>
+            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-04.jpg" alt="Carousel 1 slide 4"></div>
+            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-05.jpg" alt="Carousel 1 slide 5"></div>
+            <div class="slider-slide"><img src="images/freelink/carousel-01/slide-06.jpg" alt="Carousel 1 slide 6"></div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <div class="slider-arrows">
+            <button class="slider-arrow prev" aria-label="Previous slide">←</button>
+            <button class="slider-arrow next" aria-label="Next slide">→</button>
+          </div>
+          <div class="slider-dots"></div>
+          <div class="slide-count">1 / 6</div>
+        </div>
+      </div>
+
+      <div class="slider-project">
+        <h3 class="slider-title">Carousel 02</h3>
+        <div class="slider" data-slider>
+          <div class="slider-track">
+            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-01.jpg" alt="Carousel 2 slide 1"></div>
+            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-02.jpg" alt="Carousel 2 slide 2"></div>
+            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-03.jpg" alt="Carousel 2 slide 3"></div>
+            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-04.jpg" alt="Carousel 2 slide 4"></div>
+            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-05.jpg" alt="Carousel 2 slide 5"></div>
+            <div class="slider-slide"><img src="images/freelink/carousel-02/slide-06.jpg" alt="Carousel 2 slide 6"></div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <div class="slider-arrows">
+            <button class="slider-arrow prev" aria-label="Previous slide">←</button>
+            <button class="slider-arrow next" aria-label="Next slide">→</button>
+          </div>
+          <div class="slider-dots"></div>
+          <div class="slide-count">1 / 6</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STORIES -->
+    <section class="case-section container">
+      <div class="section-heading">
+        <div class="eyebrow">05 / Instagram Stories</div>
+        <h2>Stories</h2>
+        <p>Four-frame story sequences created to build curiosity and encourage engagement.</p>
+      </div>
+
+      <div class="slider-project">
+        <h3 class="slider-title">Story Sequence 01</h3>
+        <div class="slider" data-slider>
+          <div class="slider-track">
+            <div class="slider-slide"><img src="images/freelink/stories/story-01/slide-01.jpg" alt="Story 1 slide 1"></div>
+            <div class="slider-slide"><img src="images/freelink/stories/story-01/slide-02.jpg" alt="Story 1 slide 2"></div>
+            <div class="slider-slide"><img src="images/freelink/stories/story-01/slide-03.jpg" alt="Story 1 slide 3"></div>
+            <div class="slider-slide"><img src="images/freelink/stories/story-01/slide-04.jpg" alt="Story 1 slide 4"></div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <div class="slider-arrows">
+            <button class="slider-arrow prev" aria-label="Previous slide">←</button>
+            <button class="slider-arrow next" aria-label="Next slide">→</button>
+          </div>
+          <div class="slider-dots"></div>
+          <div class="slide-count">1 / 4</div>
+        </div>
+      </div>
+
+      <div class="slider-project">
+        <h3 class="slider-title">Story Sequence 02</h3>
+        <div class="slider" data-slider>
+          <div class="slider-track">
+            <div class="slider-slide"><img src="images/freelink/stories/story-02/slide-01.jpg" alt="Story 2 slide 1"></div>
+            <div class="slider-slide"><img src="images/freelink/stories/story-02/slide-02.jpg" alt="Story 2 slide 2"></div>
+            <div class="slider-slide"><img src="images/freelink/stories/story-02/slide-03.jpg" alt="Story 2 slide 3"></div>
+            <div class="slider-slide"><img src="images/freelink/stories/story-02/slide-04.jpg" alt="Story 2 slide 4"></div>
+          </div>
+        </div>
+        <div class="slider-controls">
+          <div class="slider-arrows">
+            <button class="slider-arrow prev" aria-label="Previous slide">←</button>
+            <button class="slider-arrow next" aria-label="Next slide">→</button>
+          </div>
+          <div class="slider-dots"></div>
+          <div class="slide-count">1 / 4</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- REELS -->
+    <section class="case-section container">
+      <div class="section-heading">
+        <div class="eyebrow">06 / Video Content</div>
+        <h2>Reels</h2>
+        <p>Short-form video content created for Freelink's social media presence.</p>
+      </div>
+
+      <div class="reel-grid">
+        <a class="reel-card" href="#" target="_blank" rel="noopener">
+          <img src="images/freelink/reel-01.jpg" alt="Freelink reel thumbnail 1">
+          <p>Reel 01 ↗</p>
+        </a>
+        <a class="reel-card" href="#" target="_blank" rel="noopener">
+          <img src="images/freelink/reel-02.jpg" alt="Freelink reel thumbnail 2">
+          <p>Reel 02 ↗</p>
+        </a>
+        <a class="reel-card" href="#" target="_blank" rel="noopener">
+          <img src="images/freelink/reel-03.jpg" alt="Freelink reel thumbnail 3">
+          <p>Reel 03 ↗</p>
+        </a>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section class="closing">
+      <h2>Find talent. Find work. Match smarter.</h2>
+      <p>A social media project focused on connection, clarity and creative communication.</p>
+    </section>
+
+  </main>
+
+  <script>
+    document.querySelectorAll("[data-slider]").forEach((slider) => {
+      const track = slider.querySelector(".slider-track");
+      const slides = Array.from(track.children);
+      const project = slider.closest(".slider-project");
+      const prev = project.querySelector(".prev");
+      const next = project.querySelector(".next");
+      const dotsContainer = project.querySelector(".slider-dots");
+      const count = project.querySelector(".slide-count");
+
+      let current = 0;
+      let startX = 0;
+      let endX = 0;
+
+      slides.forEach((slide, index) => {
+        const dot = document.createElement("button");
+        dot.className = "slider-dot" + (index === 0 ? " active" : "");
+        dot.setAttribute("aria-label", "Go to slide " + (index + 1));
+        dot.addEventListener("click", () => showSlide(index));
+        dotsContainer.appendChild(dot);
+      });
+
+      const dots = Array.from(dotsContainer.children);
+
+      function showSlide(index) {
+        current = (index + slides.length) % slides.length;
+        track.style.transform = `translateX(-${current * 100}%)`;
+
+        dots.forEach((dot, i) => {
+          dot.classList.toggle("active", i === current);
+        });
+
+        count.textContent = `${current + 1} / ${slides.length}`;
+      }
+
+      prev.addEventListener("click", () => showSlide(current - 1));
+      next.addEventListener("click", () => showSlide(current + 1));
+
+      slider.addEventListener("touchstart", (event) => {
+        startX = event.changedTouches[0].screenX;
+      }, { passive: true });
+
+      slider.addEventListener("touchend", (event) => {
+        endX = event.changedTouches[0].screenX;
+        const difference = startX - endX;
+
+        if (Math.abs(difference) > 45) {
+          showSlide(current + (difference > 0 ? 1 : -1));
+        }
+      }, { passive: true });
+
+      showSlide(0);
+    });
+  </script>
 
 </body>
 </html>
