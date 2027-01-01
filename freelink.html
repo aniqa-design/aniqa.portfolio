@@ -370,17 +370,15 @@
             gap: 18px;
         }
 
-        .reel-card {
-            aspect-ratio: 9 / 16;
-            background: #E7EBE3;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            flex-direction: column;
-            text-align: center;
-            padding: 20px;
-            color: #52634F;
-        }
+        .reel-card video {
+    width: 100%;
+    max-width: 320px;
+    aspect-ratio: 9 / 16;
+    object-fit: cover;
+    display: block;
+    margin: 0 auto 20px;
+    border-radius: 8px;
+}
 
         .reel-play {
             width: 55px;
